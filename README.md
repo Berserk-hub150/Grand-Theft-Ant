@@ -1,10 +1,10 @@
+![Grand Theft Ant cover art: an ant on a mint-green sports car at sunset in Formica Bay](media/cover.png)
+
 # Grand Theft Ant
 
 **Six legs. One stolen car. A whole waterfront to get into trouble on.**
 
 Welcome to Formica Bay. You start on foot, just behind a mint-green car. Walk up, press **F**, and take it down the palm-lined strip. Hit traffic hard enough and the patrol comes looking for you.
-
-[![Gameplay from Grand Theft Ant showing the waterfront, Sunset Circuit and the Velvet Room](media/formica-bay.webp)](media/gameplay.mp4)
 
 **[Download the game](https://github.com/Berserk-hub150/Grand-Theft-Ant/archive/refs/heads/main.zip)** · **[Watch the 9-second gameplay clip](media/gameplay.mp4)**
 
